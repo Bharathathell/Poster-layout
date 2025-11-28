@@ -1,0 +1,112 @@
+.bigdiv{
+    display: flex;
+    gap: 10px;
+
+
+    
+}
+.div1{
+    width: 50%;
+    display: grid;
+    grid-template-columns: 1fr 200px;
+    grid-template-rows: 200px 1fr;
+    grid-template-areas: "topleft topright"
+    "bottomfull bottomfull";
+    gap: 10px;
+
+}
+.topleft{
+    grid-area:topleft ;
+    border: solid;
+    background-color: blue;
+    border-radius: 10px;
+    
+}
+.topright{
+    grid-area:topright;
+    border: solid;
+    background-color:blue;
+    border-radius: 10px;
+    
+    
+}
+.bottomfull{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    grid-area: bottomfull;
+    border: solid;
+    height: 60vh;
+    background-color:blue;
+    border-radius: 10px;
+}
+.p1{
+    text-align: left;
+    color: white;
+}
+.h11{
+    color: white;
+    font-size: 100px;
+    
+}
+.sidediv{
+    
+    width: 17%;
+    display: grid;
+    grid-template-columns:1fr ;
+    grid-template-rows: 90px 90px 90px 90px 200px;
+    grid-template-areas:"b1 b1" 
+    "b2 b2"
+    "b3 b3"
+    "b4 b4"
+    "last last";
+    gap: 10px;
+
+}
+.sidediv2{
+    gap: 10px;
+    grid-template-rows: 90px 90px 90px 90px 200px;
+    grid-template-areas:"b1 b1" 
+    "b2 b2"
+    "b3 b3"
+    "b4 b4"
+    "last last";
+}
+.b1{
+    display: flex;
+    align-items: start;
+    grid-area: b1;
+    border: solid;
+    background-color: blue;
+
+
+}
+.b2{
+    grid-area: b2;
+    border: solid;
+    background-color: blue;
+
+}
+.b3{
+    grid-area: b3;
+    border: solid;
+    background-color: blue;
+
+}
+.b4{
+    grid-area: b4;
+    border: solid;
+    background-color: blue;
+
+    
+}
+.last{
+    grid-area: last;
+    border: solid;
+    background-color: blue;
+
+       
+}
+.p2{
+    color: white;
+}
